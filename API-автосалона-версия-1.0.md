@@ -59,21 +59,21 @@ XML возвращается при запросе URL:
 
 **Описание XML**
 
->' <?xml version="1.0" encoding="UTF-8" ?>
-> <response id="marks">
->   <marks>
->     <mark mark_id="[Код марки]">
->       <name>[Название марки]</name>
->       <count>[Количество активных авто]</count>
->       <models>
->         <model model_id="[Код модели]">
->           <name>[Название модели]</name>
->           <count>[Количество активных авто]</count>
->         </model>
->       </models>
->     </mark>
->   </marks>
-> </response>'
+'<?xml version="1.0" encoding="UTF-8" ?>
+ <response id="marks">
+   <marks>
+     <mark mark_id="[Код марки]">
+       <name>[Название марки]</name>
+       <count>[Количество активных авто]</count>
+       <models>
+         <model model_id="[Код модели]">
+           <name>[Название модели]</name>
+           <count>[Количество активных авто]</count>
+        </model>
+       </models>     
+     </mark>
+   </marks>
+ </response>'
 
 **Данные отсортированы в следующем порядке:**
 * Марки отсортированы по алфавиту;
