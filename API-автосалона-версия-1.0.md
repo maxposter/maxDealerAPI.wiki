@@ -61,8 +61,8 @@ XML возвращается при запросе URL:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
- <response id="marks">
-   <marks>
+<response id="marks">
+  <marks>
      <mark mark_id="[Код марки]">
        <name>[Название марки]</name>
        <count>[Количество активных авто]</count>
@@ -70,11 +70,11 @@ XML возвращается при запросе URL:
          <model model_id="[Код модели]">
            <name>[Название модели]</name>
            <count>[Количество активных авто]</count>
-        </model>
+         </model>
        </models>     
      </mark>
-   </marks>
- </response>
+  </marks>
+</response>
 ```
 
 ### Форма поиска транспортного средства (search_form)
