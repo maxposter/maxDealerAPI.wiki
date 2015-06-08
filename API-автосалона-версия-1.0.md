@@ -59,18 +59,12 @@ XML возвращается при запросе URL:
 
 **Описание XML**
 
-`<?xml version="1.0" encoding="UTF-8" ?>
-
+```xml
  <response id="marks">
-
    <marks>
-
      <mark mark_id="[Код марки]">
-
        <name>[Название марки]</name>
-
        <count>[Количество активных авто]</count>
-
        <models>
          <model model_id="[Код модели]">
            <name>[Название модели]</name>
@@ -79,7 +73,8 @@ XML возвращается при запросе URL:
        </models>     
      </mark>
    </marks>
- </response>`
+ </response>
+```
 
 **Данные отсортированы в следующем порядке:**
 * Марки отсортированы по алфавиту;
