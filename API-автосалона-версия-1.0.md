@@ -60,6 +60,7 @@ XML возвращается при запросе URL:
 **Описание XML**
 
 ```xml
+<?xml version="1.0" encoding="UTF-8" ?>
  <response id="marks">
    <marks>
      <mark mark_id="[Код марки]">
@@ -77,13 +78,22 @@ XML возвращается при запросе URL:
 ```
 
 ### Форма поиска транспортного средства (search_form)
+
 **Содержание**
+
 XML содержит данные, для формирования формы поиска по транспортным средствам.
+
 **Способ получения**
-XML возвращается при запросе URL 
-http://export1.maxposter.ru/[Код API]/ [Код автосалона]/search_form.xml. 
+
+XML возвращается при запросе URL: 
+
+`http://export1.maxposter.ru/[Код API]/[Код автосалона]/search_form.xml. `
+
 Данные формы установлены в значения по умолчанию.
-Описание XML
+
+**Описание XML**
+
+```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <response id="search_form">
   <search_form>
@@ -132,6 +142,7 @@ http://export1.maxposter.ru/[Код API]/ [Код автосалона]/search_f
     </list>
   </search_form>
 </response>
+```
 Список транспортных средств (vehicles)
 Содержание
 XML содержит:
