@@ -349,7 +349,7 @@ XML возвращается при запросе URL:
 
 `http://export1.maxposter.ru/[Код API]/[Код автосалона]/full_vehicles.xml`
 
-Параметры и способ их передачи аналогичны [списку транспортных средств (vehicles)]()
+Параметры и способ их передачи аналогичны [списку транспортных средств (vehicles)](https://github.com/maxposter/maxDealerAPI/wiki/API-%D0%B0%D0%B2%D1%82%D0%BE%D1%81%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-1.0#%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-vehicles)
 
 **Описание XML**
 
@@ -358,7 +358,7 @@ XML возвращается при запросе URL:
 <response id="full_vehicles">
   <vehicles>
     <vehicle vehicle_id="[Код объявления]" dealer_id="[Код автосалона]" type="[Тип тр.средства]">
-      <!-- Содержание аналогично ноде из описания транспортного средства -->
+      <!-- Содержание аналогично содержанию `vehicle` из описания транспортного средства -->
     </vehicle>
   </vehicles>
 </response>
