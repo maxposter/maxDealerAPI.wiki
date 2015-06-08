@@ -23,13 +23,13 @@
 ## Порядок формирования URL
 Интернет-сервис построен на базе архитектуры REST, и использует запросы типа GET и POST.
 URL формируется следующим образом:
-* Адрес зеркала (http://export1.maxposter.ru или http://export2.maxposter.ru)
-* Версия API (например: /api1)
-* Код автосалона (например: /5)
-* Идентификатор запрашиваемых данных (например: /full_vehicles.xml)
-* Параметры запроса (например: ?page_size=100&page=1)
+* Адрес зеркала (`http://export1.maxposter.ru` или `http://export2.maxposter.ru`)
+* Версия API (например: `/api1`)
+* Код автосалона (например: `/5`)
+* Идентификатор запрашиваемых данных (например: `/full_vehicles.xml`)
+* Параметры запроса (например: `?page_size=100&page=1`)
 
-Пример URL: http://export1.maxposter.ru/api1/5/full_vehicles.xml?page_size=100&page=1
+Пример URL: `http://export1.maxposter.ru/api1/5/full_vehicles.xml?page_size=100&page=1`
 
 ## Актуальность данных
 Ответы Интернет-сервиса сопровождаются заголовками:
