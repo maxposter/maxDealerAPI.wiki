@@ -28,6 +28,7 @@ URL формируется следующим образом:
 * Параметры запроса (например: `?page_size=100&page=1`)
 
 Пример URL: 
+
 `http://export1.maxposter.ru/api1/5/full_vehicles.xml?page_size=100&page=1`
 
 ## Актуальность данных
