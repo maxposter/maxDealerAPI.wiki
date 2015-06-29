@@ -75,7 +75,7 @@ XML возвращается при запросе URL:
      </mark>
   </marks>
 </response>
-```
+
 
 ### Форма поиска транспортного средства (search_form)
 
@@ -208,7 +208,7 @@ XML возвращается при запросе URL:
       <photo photo_id="[Уникальный код фото]" file_name="[Уникальное имя файла]">
           <thumbnail>[Ссылка на уменьшенное изображение главной фотографии авто]</thumbnail>
       </photo>
-      <video video_id="[id video на yourtube]">[http ссылка на видео на yourtube]</video>
+      <video video_id="[id video на youtube]">[http ссылка на видео на youtube]</video>
       <dates>
         <created_at>[Дата создания объявления в формате ГГГГ-ММ-ДД]</created_at>
         <updated_at>[Дата изменения объявления в формате ГГГГ-ММ-ДД]</updated_at>
