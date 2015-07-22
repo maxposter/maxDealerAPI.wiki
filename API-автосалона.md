@@ -337,6 +337,10 @@ XML возвращается при запросе URL:
       </photo>
       ...
     </photos>
+    <options>
+      <option>[Название опции]</option>
+      ...
+    </options>
     <dates>
       <created_at>[Дата создания объявления в формате ГГГГ-ММ-ДД]</created_at>
       <updated_at>[Дата изменения объявления в формате ГГГГ-ММ-ДД]</updated_at>
