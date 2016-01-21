@@ -217,6 +217,7 @@ XML возвращается при запросе URL:
           <thumbnail>[Ссылка на уменьшенное изображение главной фотографии авто]</thumbnail>
       </photo>
       <video video_id="[id video на youtube]">[http ссылка на видео на youtube]</video>
+      <vimeo_video video_id="[id video на vimeo]">[http ссылка на видео на vimeo]</video>
       <dates>
         <created_at>[Дата создания объявления в формате ГГГГ-ММ-ДД]</created_at>
         <updated_at>[Дата изменения объявления в формате ГГГГ-ММ-ДД]</updated_at>
