@@ -345,6 +345,8 @@ XML возвращается при запросе URL:
       </photo>
       ...
     </photos>
+    <video video_id="[id video на youtube]">[http ссылка на видео на youtube]</video>
+    <vimeo_video video_id="[id video на vimeo]">[http ссылка на видео на vimeo]</video>
     <options>
       <option>[Название опции]</option>
       ...
