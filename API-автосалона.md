@@ -181,6 +181,7 @@ XML возвращается при запросе URL:
   </search_form>
   <vehicles>
     <vehicle vehicle_id="[Код объявления]" dealer_id="[Код автосалона]" type="[Тип тр.средства]">
+      <category category_id="[Код категории ТС]">[Категория ТС]</category>
       <mark mark_id="[Код марки]">[Название марки]</mark>
       <model model_id="[Код модели]">[Название модели]</model>
       <year>[Год выпуска]</year>
@@ -245,6 +246,7 @@ XML возвращается при запросе URL:
 <?xml version="1.0" encoding="UTF-8" ?>
 <response id="vehicle">
   <vehicle vehicle_id="[Код объявления]" dealer_id="[Код автосалона]" type="[Тип тр.средства]">
+    <category category_id="[Код категории ТС]">[Категория ТС]</category>
     <mark mark_id="[Код марки]">[Название марки]</mark>
     <model model_id="[Код модели]">[Название модели]</model>
     <year>[Год выпуска]</year>
