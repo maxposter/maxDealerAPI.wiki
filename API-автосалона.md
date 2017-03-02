@@ -294,7 +294,7 @@ XML возвращается при запросе URL:
       <without_customs /><!-- Цена указана без учета таможенных сборов -->
       <bargaining /><!-- По цене возможен торг -->
     </price>
-    <pts_owner_count>[Количества владельцев по ПТС]</pts_owner_count>
+    <pts_owner_count value="[Количество владельцев по ПТС, число]">[Количества владельцев по ПТС]</pts_owner_count>
     <availability availability_id="[Код начилия]">[Название наличия тр.средства]</availability>
     <armored /><!-- Бронированный автомобиль -->
     <abs /><!-- Есть антиблокировочная система -->
@@ -322,6 +322,7 @@ XML возвращается при запросе URL:
       <tinted /><!-- Есть тонированные стекла -->
     </windows>
     <seats>
+      <count>[Количество мест, число]</count>
       <heater /><!-- Есть обогрев сидений-->
       <driver_adjustment>[Название способа регулировки сидения]</driver_adjustment>
       <passanger_adjustment>[Название способа регулировки сидения]</passanger_adjustment>
@@ -331,7 +332,7 @@ XML возвращается при запросе URL:
     <central_lock /><!-- Есть центральный замок -->
     <airbag>[Количество подушек безопасности]</airbag>
     <climate_control>[Название способа управления климатом]</climate_control>
-    < multimedia >[Название пакета мультимедиа]</ multimedia >
+    <multimedia>[Название пакета мультимедиа]</multimedia>
     <compartment>
       <decoration>[Название отедлки салона]</decoration>
       <color>[Оттенок салона]</color>
