@@ -214,6 +214,10 @@ XML возвращается при запросе URL:
         <without_customs /><!-- Цена указана без учета таможенных сборов -->
       </price>
       <availability availability_id="[Код начилия]">[Название наличия тр.средства]</availability>
+      <stickers>
+        <sticker><![CDATA[Стикер]]></sticker>
+        <sticker><![CDATA[Стикер]]></sticker>
+      </stickers>
       <photo photo_id="[Уникальный код фото]" file_name="[Уникальное имя файла]">
           <thumbnail>[Ссылка на уменьшенное изображение главной фотографии авто]</thumbnail>
       </photo>
@@ -296,6 +300,10 @@ XML возвращается при запросе URL:
     </price>
     <pts_owner_count value="[Количество владельцев по ПТС, число]">[Количества владельцев по ПТС]</pts_owner_count>
     <availability availability_id="[Код начилия]">[Название наличия тр.средства]</availability>
+    <stickers>
+      <sticker><![CDATA[Стикер]]></sticker>
+      <sticker><![CDATA[Стикер]]></sticker>
+    </stickers>
     <armored /><!-- Бронированный автомобиль -->
     <abs /><!-- Есть антиблокировочная система -->
     <asr /><!-- Есть антипробуксовочная система -->
