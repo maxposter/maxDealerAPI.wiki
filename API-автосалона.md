@@ -213,6 +213,7 @@ XML возвращается при запросе URL:
         <value unit="[Код валюты]" rub_price="[Стоимость в рублях]">[Стоимость тр.средства]</value>
         <with_discount unit="[Код валюты]" rub_price="[Стоимость в рублях]">[Стоимость тр.средства]</with_discount><!-- Цена со скидкой -->
         <without_customs /><!-- Цена указана без учета таможенных сборов -->
+        <import_skip_update_price /><!-- Блок с ценой не изменяется импортом -->
       </price>
       <availability availability_id="[Код начилия]">[Название наличия тр.средства]</availability>
       <stickers>
@@ -299,6 +300,7 @@ XML возвращается при запросе URL:
       <with_discount unit="[Код валюты]" rub_price="[Стоимость в рублях]">[Стоимость тр.средства]</with_discount><!-- Цена со скидкой -->
       <without_customs /><!-- Цена указана без учета таможенных сборов -->
       <bargaining /><!-- По цене возможен торг -->
+      <import_skip_update_price /><!-- Блок с ценой не изменяется импортом -->
     </price>
     <pts_owner_count value="[Количество владельцев по ПТС, число]">[Количества владельцев по ПТС]</pts_owner_count>
     <availability availability_id="[Код начилия]">[Название наличия тр.средства]</availability>
