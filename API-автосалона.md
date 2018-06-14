@@ -262,6 +262,7 @@ XML возвращается при запросе URL:
     <mark mark_id="[Код марки]">[Название марки]</mark>
     <model model_id="[Код модели]">[Название модели]</model>
     <modification modification_id="[Код модификации]">[Название модификации]</modification>
+    <complectation complectation_id="[Код комплектации]">[Название комплектации]</complectation><!-- Может отсутствовать -->
     <year>[Год выпуска]</year>
     <brand_color_name>[Наименование цвета, отсутствует если не заполнено, только для "новых" авто]</brand_color_name>
     <brand_color_code>[Код цвета, отсутствует если не заполнено, только для "новых" авто]</brand_color_code>
