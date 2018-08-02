@@ -226,6 +226,7 @@ XML возвращается при запросе URL:
         <sticker><![CDATA[Стикер]]></sticker>
         <sticker><![CDATA[Стикер]]></sticker>
       </stickers>
+      <reserve><status>[true или false]</status></reserve>
       <photo photo_id="[Уникальный код фото]" file_name="[Уникальное имя файла]">
           <thumbnail>[Ссылка на уменьшенное изображение главной фотографии авто]</thumbnail>
       </photo>
@@ -321,6 +322,11 @@ XML возвращается при запросе URL:
       <sticker><![CDATA[Стикер]]></sticker>
       <sticker><![CDATA[Стикер]]></sticker>
     </stickers>
+    <reserve>
+      <status>[true или false]</status>
+      <comment><![CDATA[Текст]]></comment><!-- Может отсутствовать -->
+      <expires_at>[Дата завершения резерва в формате ГГГГ-ММ-ДД ЧЧ:ММ:СС]</expires_at><!-- Может отсутствовать -->
+    </reserve>
     <armored /><!-- Бронированный автомобиль -->
     <abs /><!-- Есть антиблокировочная система -->
     <asr /><!-- Есть антипробуксовочная система -->
